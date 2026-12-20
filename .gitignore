@@ -1,0 +1,12 @@
+# Scan artifacts (may contain client data, tokens, internal URLs)
+*.jsonl
+*.log
+report/
+reports/
+findings.csv
+report.html
+
+# Python
+__pycache__/
+*.pyc
+.venv/
